@@ -1,0 +1,35 @@
+name: my_flutter_app
+description: A new Flutter project
+publish_to: "none" # Remove this line if you plan to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.0.15
+
+
+  # Add common Flutter dependencies here (optional)
+  cupertino_icons: ^1.0.8
+  firebase_core: ^3.8.1
+  firebase_auth: ^5.3.4
+  file_picker: ^8.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^4.0.0
+
+flutter:
+
+  # Include Material Design icons
+  uses-material-design: true
+
+  # ✅ Add your assets folder here
+  assets:
+    - assets/images/

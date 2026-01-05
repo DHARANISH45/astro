@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252850927039",
+    "project_id": "astro-3c39e",
+    "storage_bucket": "astro-3c39e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252850927039:android:bc5631ec0ef2503e02dd0a",
+        "android_client_info": {
+          "package_name": "com.company.astro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD0HDP9erTvPYzLAvjQhNgmWUEYlbz-5es"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
